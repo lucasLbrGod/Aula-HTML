@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt_br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>atividade</title>
+</head>
+<body>
+     <h2>cadastro aluno</h2>
+<form action="me">
+       <fieldset>
+            <legend>contato</legend>
+           <label for="nome_usuario">Nome:</label>
+           <input type="text" name="name" id="nome_usuario" size="50">
+           <br><br>
+           <label for="emai_usuario">Gmail:</label>
+           <input type="email" name="emai_usuario" id="emai_usuario">
+           <br><br>
+           <label for="Contato_usuario">idade</label>
+           <input type="number" name="idade" id="Contato_usuario" required>
+           <br><br>
+           <label for="cep">CEP</label>
+           <input type="number" name="cep" id="cep">
+           <br><br>
+           <label for=""></label>
+           <label for="senha">senha</label>
+           <input type="password" name="senha" id="senha">
+           <br><br>
+           <input type="date" name="" id="">
+        </fieldset> 
+        <br><br>
+        <br><br>
+        <legend>Informacoes</legend>
+        <fieldset>
+            <p>cidade</p>
+            <input type="radio" name="cidade" id="cidade1">
+            <label for="cidade1">viamao</label> <br>
+            <input type="radio" name="cidade" id="cidade2">
+            <label for="cidade2">Canoas</label><br>
+            <input type="radio" name="cidade" id="cidade3">
+            <label for="cidade3">Alvorada</label><br>
+            <input type="radio" name="cidade" id="cidade4">
+            <label for="cidade4">Gravataí</label><br>
+            <br>
+            <p>Unidade</p>
+            <input type="checkbox" name="unidade_1" id="bairro">
+            <label for="bairro">Asis brasil</label><br>
+            <input type="checkbox" name="protasio" id="bairro2">
+            <label for="bairro2">Protasio Alves</label><br>
+            <input type="checkbox" name="moinhos" id="bairro3">
+            <label for="bairro3">Moinhos de vento</label><br>
+        </fieldset>
+            <br><br>
+            <label for="time">Selecione seu cuso:</label>
+            <select name="lista_curso" id="curso"> 
+                <option value="#" hidden selected>selecione o cuso</option>
+                <option value="WEB">Desen.WEB</option>
+                <option value="TI">SuporteT.I</option>
+                <option value="PowerB">PowerB.I</option>
+                <option value="ERP">Adm.ERP</option>  
+        </select>
+        
+    </select><br/><br/>
+    <label for="cidade">Escolha a sua Cidade na lista:</label>
+     <input autocomplete="on" list="cidade" name="" id="cidade" placeholder="Sua Cidade" />
+    <datalist id="cidade"></datalist>
+    <option value="São_Paulo"></option>
+    <option value="Campinas"></option>
+    <option value="Santos"></option>
+    <option value="Santo_André"></option>
+    <option value="Osasco"></option>
+    </datalist>
+        <br>
+        <label for="fead">deixe seu comentario</label><br>
+        <textarea name="fead" id="fead"placeholder="deixe aqui seu comentario"></textarea>
+        <br><br>
+        <input type="submit" value="login">
+
+</body>
+</html>
